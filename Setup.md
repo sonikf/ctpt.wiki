@@ -62,3 +62,8 @@
 ![3](https://user-images.githubusercontent.com/4933899/209933345-13a22e6f-24be-4a71-bf7f-0e9001226aeb.png)
 
 # Αρίθμηση παραστατικών
+
+![1](https://user-images.githubusercontent.com/4933899/209939688-68da051f-03e2-48a0-86a5-d2d235d06b35.png)
+
+![2](https://user-images.githubusercontent.com/4933899/209939710-3b1fc737-dda4-49d2-b20b-3feb8a73aa96.png)
+
