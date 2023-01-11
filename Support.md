@@ -1,0 +1,47 @@
+---
+
+- [Discussions](https://github.com/sonikf/ctpt/discussions)
+- [CTPT issues](https://github.com/sonikf/ctpt/issues)
+- [Troubleshooting](#Troubleshooting)
+
+---
+
+# Discussions
+
+# CTPT issues
+
+# Troubleshooting
+
+* Make sure your user has the necessary permissions (user tab).
+
+![h1](https://user-images.githubusercontent.com/93765174/209855816-ef8b9a89-efa7-4c24-ad24-22a4f9c422d7.png)
+
+* Make sure the htdocs/custom/ctpt folder and subfolders have the necessary permissions rwx r-x r-x or 755 and files rw- r-- r-- or 644 
+
+![h2](https://user-images.githubusercontent.com/93765174/209855828-2b3072d8-f5b4-4e30-9179-d96fedda6814.png)
+
+* Make sure the number of t's in the mercure mask is the same as the number
+   of characters after TE_ in the 3rd party Types dictionary.
+
+   e.g  {ttt}{0000} ->  TE_ABC or {t}{0000} ->  TE_C
+
+* If your language uses non latin characters
+
+  1. Make sure (TE_) in the Third Party Types dictionary is in Latin.
+
+  2. Up to Dolibarr version 16 the 3rd party Types dictionary does not support
+non latin characters, but you can achieve this with a small change in
+htdocs/core/lib/functions2.lib.php(This is fixed in 17.0.0)
+
+from
+
+`$masktype_value = substr(preg_replace('/^TE_/', '', $objsoc->typent_code),`
+`0, dol_strlen($regType[1]));`
+
+to
+
+`$masktype_value = dol_substr(preg_replace('/^TE_/', '',`
+`$objsoc->typent_code), 0, dol_strlen($regType[1]));`
+
+* Finally, delete the extrafield from Settings->Modules-Invoices-Additional features (invoices) and
+   disable/enable the module again
