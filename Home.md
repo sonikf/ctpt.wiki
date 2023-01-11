@@ -1,10 +1,9 @@
 # This is the CTPT wiki!
 
 ---
-**Περιεχόμενα**
+**Ελληνικά**
 ---
 
-- [[Home]]
 - [[Ρύθμιση]]
   - [[Εγκατάσταση Module|Ρύθμιση#Εγκατάσταση-Module]]
   - [[Παραμετροποίηση Module|Ρύθμιση#Παραμετροποίηση-Module]]
@@ -13,3 +12,12 @@
   - [[Επικοινωνία-Συζήτηση|Υποστήριξη#Επικοινωνία---Συζήτηση]]
   - [[Αναφορά προβλήματος|Υποστήριξη#Αναφορά προβλήματος]]
   - [[Επίλυση προβλημάτων|Υποστήριξη#Επίλυση προβλημάτων]]
+
+---
+**English**
+---
+
+- [[Support]]
+  - [[Discussions|https://github.com/sonikf/ctpt/discussions]]
+  - [[CTPT issues|Support#CTPT-issues]]
+  - [[Troubleshooting|Support#Troubleshooting]]
