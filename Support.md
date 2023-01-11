@@ -1,14 +1,33 @@
 ---
 
-- [Discussions](https://github.com/sonikf/ctpt/discussions)
-- [CTPT issues](https://github.com/sonikf/ctpt/issues)
+- [Discussions](#Discussions)
+- [CTPT issues](#CTPT-issues)
 - [Troubleshooting](#Troubleshooting)
 
 ---
 
 # Discussions
+Wanna share a thought, idea? 
+Click [here](https://github.com/sonikf/ctpt/discussions)
 
 # CTPT issues
+For any issue regarding CTPT module please click [here](https://github.com/sonikf/ctpt/issues)
+after reading the next section.
+
+Please post your instance info e.g.:
+
+Version Dolibarr: 16.0.1
+
+OS: GNU/Linux
+
+Web Server: Apache/2.4.54
+
+PHP: 7.4.33
+
+MariaDB/MySQL: 10.5.18
+
+A screenshot presenting the problem would be very much appreciated!
+
 
 # Troubleshooting
 
