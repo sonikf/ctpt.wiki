@@ -44,13 +44,13 @@ A screenshot presenting the problem would be very much appreciated!
 
    e.g  {ttt}{0000} ->  TE_ABC or {t}{0000} ->  TE_C
 
-* If your language uses non latin characters
+> :information_source:  If your language uses non latin characters
 
   1. Make sure (TE_) in the Third Party Types dictionary is in Latin.
 
-  2. Up to Dolibarr version 16 the 3rd party Types dictionary does not support
-non latin characters, but you can achieve this with a small change in
-htdocs/core/lib/functions2.lib.php(This is fixed in 17.0.0)
+  2. Up to Dolibarr version 16 the 3rd party Types dictionary **does not** support
+non latin characters after (TE_), but you can achieve this with a small change in
+htdocs/core/lib/functions2.lib.php (**This is fixed in 17.0.0**)
 
 from
 
