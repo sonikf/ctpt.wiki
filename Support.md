@@ -54,13 +54,11 @@ htdocs/core/lib/functions2.lib.php (**This is fixed in 17.0.0**)
 
 from
 
-`$masktype_value = substr(preg_replace('/^TE_/', '', $objsoc->typent_code),`
-`0, dol_strlen($regType[1]));`
+`$masktype_value = substr(preg_replace('/^TE_/', '', $objsoc->typent_code), 0, dol_strlen($regType[1]));`
 
 to
 
-`$masktype_value = dol_substr(preg_replace('/^TE_/', '',`
-`$objsoc->typent_code), 0, dol_strlen($regType[1]));`
+`$masktype_value = dol_substr(preg_replace('/^TE_/', '', $objsoc->typent_code), 0, dol_strlen($regType[1]));`
 
 * Finally, delete the extrafield from Settings->Modules-Invoices-Additional features (invoices) and
    disable/enable the module again
