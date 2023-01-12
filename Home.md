@@ -16,7 +16,10 @@
 ---
 ## English
 ---
-
+- [[Setup]]
+  - [[Installation|Setup#Installation]]
+  - [[Third party type mask set up|Setup#Third party type mask set up]]
+  - [[Mercure setup|Setup#Mercure setup]]
 - [[Support]]
   - [[Discussions|https://github.com/sonikf/ctpt/discussions]]
   - [[CTPT issues|Support#CTPT-issues]]
