@@ -44,6 +44,8 @@ A screenshot presenting the problem would be very much appreciated!
 
    e.g  {ttt}{0000} ->  TE_ABC or {t}{0000} ->  TE_C
 
+* During the cloning of an older invoice you should choose the mask first before validating
+
 > :information_source:  If your language uses non latin characters
 
   1. Make sure (TE_) in the Third Party Types dictionary is in Latin.
