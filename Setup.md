@@ -13,7 +13,7 @@
 ![inst4](https://user-images.githubusercontent.com/93765174/212182410-ec1c44a5-9654-4dff-a2cb-0fe95af4cce1.png)
 
 
-## Third party type mask set up
+## Third party type mask setup
 
 
 ![tpt](https://user-images.githubusercontent.com/93765174/212170142-a0676d1b-5bff-4e5c-b93d-bc8515a9efa4.png)
